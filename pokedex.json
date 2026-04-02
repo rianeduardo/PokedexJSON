@@ -1,0 +1,70 @@
+{
+  "fogo": [
+    {
+      "nome": "Charmander",
+      "geracao": 1
+    },
+    {
+      "nome": "Charmeleon",
+      "geracao": 1
+    },
+    {
+      "nome": "Charizard",
+      "geracao": 1
+    }
+  ],
+  "agua": [
+    {
+      "nome": "Squirtle",
+      "geracao": 1
+    }
+  ],
+  "grama": [
+    {
+      "nome": "Bulbasaur",
+      "geracao": 1
+    }
+  ],
+  "psiquico": [
+    {
+      "nome": "Mew",
+      "geracao": 1
+    }
+  ],
+  "metal": [
+    {
+      "nome": "Aggron",
+      "geracao": 3
+    }
+  ],
+  "normal": [
+    {
+      "nome": "Snorlax",
+      "geracao": 1
+    }
+  ],
+  "venenoso": [
+    {
+      "nome": "Venonat",
+      "geracao": 1
+    }
+  ],
+  "eletrico": [
+    {
+      "nome": "Pikachu",
+      "geracao": 1
+    }
+  ],
+  "pedra": [
+    {
+      "nome": "Geodude",
+      "geracao": 1
+    }
+  ],
+  "terrestre": [
+    {
+      "nome": "Sandslash",
+      "geracao": 1
+    }
+  ]
+}
